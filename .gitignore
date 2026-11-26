@@ -1,0 +1,20 @@
+# Secrets
+.env
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+*.ovpn
+*.kdbx
+
+# Backups and exports that may contain secrets
+*.bak
+*.backup
+config.xml
+*.tar.gz
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
